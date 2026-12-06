@@ -3,17 +3,17 @@
 Undergraduate Student, Computer Engineering
 
 - Email: bardia112@gmail.com
-- GitHub / LinkedIn: (links in original CV)
+- Google Scholar / GitHub / LinkedIn: (links in original CV)
 - Location: Tehran, Iran
 
 ---
 
 ## Research Interests
 
+- GNNs & Knowledge Graphs
+- Graph Learning for Drug Discovery
 - Computer Vision
 - Efficient & On-Device Deep Learning
-- Graph Neural Networks
-- Datasets & Benchmarking
 
 ---
 
@@ -22,8 +22,8 @@ Undergraduate Student, Computer Engineering
 **B.S. in Computer Engineering**, Amirkabir University of Technology, Tehran, Iran
 *2022 – Feb 2027 (expected)*
 
-- CGPA: 17.56 / 20 (3.64 / 4.0)
-- Last 64 credits: 18.64 / 20 (3.97 / 4.0)
+- CGPA: 17.36 / 20 (3.56 / 4.0)
+- Last Year (2025–26): 18.95 / 20 (4.0 / 4.0)
 
 ---
 
@@ -32,33 +32,34 @@ Undergraduate Student, Computer Engineering
 ### Research Assistant, Data Science Lab
 *2026 – Present* | Advisor: Dr. Mostafa Chehreghani
 
-- Researching LLM integration into GNNs and knowledge graphs
-- Conducting an ablation study of TxGNN (Nature Medicine, 2024), testing whether its zero-shot drug-repurposing gains stem from prior clinical knowledge rather than learned GNN representations (comment paper in preparation)
+- Researching graph-theoretic analysis of GNNs and knowledge graphs
+- Ablation study of TxGNN (Nature Medicine, 2024): curated knowledge vs. learned GNN representations in zero-shot drug repurposing (under review at Nature Communications)
 
 ### Research Assistant, Intelligent Computing & Communication Infrastructure Lab (ICCI)
 *2025 – 2026* | Advisor: Dr. Hamed Farbeh
 
-- Real-time, on-device obstacle detection for pedestrian safety; three manuscripts under review (listed below)
+- On-device obstacle detection for pedestrian safety; three manuscripts under review (below)
 
 #### Manuscripts Under Review
-*Preprints forthcoming on arXiv*
 
-1. A. Zandi, S. Nami, R. Ganjipour, **B. Sabagh Kermani**, A. Tarabkhah, H. Farbeh. **Real-Time Obstacle Detection and Distance Estimation on Smartphones for Visually Impaired and Distracted Pedestrians.** Submitted to *IEEE Transactions on Intelligent Transportation Systems*. [code]
-   - *My role:* contributed to implementing the early-exit heads, and implemented ARCore depth-based distance estimation with a monocular focal-length fallback and the on-device benchmarks; the compressed YOLOv8n ran up to 8× faster on a mid-range phone (3.2 s → 0.39 s), recommended setup at 0.42–0.48 s with 0.81 recall.
+1. R. Ganjipour, **B. Sabagh Kermani**, M. Haghir Chehreghani. **Disentangling Curated Knowledge from Graph Learning in Zero-Shot Drug Repurposing.** Submitted to *Nature Communications*.
+   - Across 12 ablations of TxGNN: two curated relations (2.8% of edges) explain 84% of its zero-shot performance.
 
-2. A. Zandi, A. Azami, **B. Sabagh Kermani**, P. Abbasian, R. Ganjipour, S. Nami, H. Farbeh. **ROD-Dataset: A Pedestrian-Perspective Benchmark of 25 Urban Obstacle Classes for Real-Time Detection.** Under review. [Kaggle] | [HuggingFace]
-   - 24,326 images and 40,195 annotated instances across 25 classes, merging 29 public collections with street-level imagery captured in Tehran and Toronto.
-   - *My role:* collected and annotated part of the field-captured imagery.
-   - Benchmarked six YOLO generations (v8–v26), showing recall and mAP rankings disagree; open source (MIT) with 88K+ Hugging Face downloads.
+2. A. Zandi, S. Nami, R. Ganjipour, **B. Sabagh Kermani**, A. Tarabkhah, H. Farbeh. **Real-Time Obstacle Detection and Distance Estimation on Smartphones for Visually Impaired and Distracted Pedestrians.** Submitted to *IET Cyber-Physical Systems: Theory & Applications*. [arXiv] | [code]
+   - *My role:* implemented early-exit heads; built ARCore depth-based distance estimation with a monocular fallback and the on-device benchmarks (YOLOv8n up to 8× faster on a mid-range phone, 3.2 s → 0.39 s).
 
-3. A. Zandi, A. Ashrafi, S. Nami, S. S. Neghahban, A. Entezari, P. Abbasian, A. Azami, P. Taherzadeh, **B. Sabagh Kermani**, R. Ganjipour, H. Farbeh. **From White Canes to Edge AI: A Survey of Assistive Navigation Technologies for Blind and Low-Vision Individuals.**
-   - PRISMA-based review of 108 studies (2008–2026) in a four-era taxonomy; contributed the literature review of lightweight YOLO methods (pruning, quantization, attention) for its edge-optimization synthesis.
+3. A. Zandi, A. Azami, **B. Sabagh Kermani**, P. Abbasian, R. Ganjipour, S. Nami, H. Farbeh. **ROD-Dataset: A Pedestrian-Perspective Benchmark of 25 Urban Obstacle Classes for YOLO-Based Detection.** Submitted to *Multimedia Tools and Applications*. [arXiv] | [Kaggle] | [HuggingFace]
+   - 24,326 images, 25 classes, six YOLO generations benchmarked; 100K+ Hugging Face downloads.
+   - *My role:* collected and annotated part of the Tehran/Toronto field imagery.
+
+4. A. Zandi, A. Ashrafi, S. Nami, S. S. Neghahban, A. Entezari, P. Abbasian, A. Azami, P. Taherzadeh, **B. Sabagh Kermani**, R. Ganjipour, H. Farbeh. **From White Canes to Edge AI: A Survey of Assistive Navigation Technologies for Blind and Low-Vision Individuals.** Submitted to *Disability and Rehabilitation: Assistive Technology*. [arXiv]
+   - PRISMA review of 108 studies; reviewed lightweight-detection literature from autonomous driving and agriculture.
 
 ---
 
 ## Skills & Expertise
 
-- **Computer Vision & Deep Learning:** PyTorch, Ultralytics/YOLO, Object Detection, Pose Estimation, Model Compression, PyG
+- **Graph ML & Deep Learning:** PyTorch, PyTorch Geometric (PyG), GNNs, Knowledge Graphs, Object Detection, Model Compression
 - **Programming Languages:** Python, Kotlin, Java, C/C++
 - **Technologies & Tools:** Docker, Prometheus, Grafana, Git, LaTeX
 
@@ -96,10 +97,9 @@ Android app (Kotlin, MediaPipe Pose Landmarker) analyzing squats, sit-ups, push-
 
 ## Courses & Certifications
 
-- Online: CS231N: Deep Learning for Computer Vision, Stanford (Fei-Fei Li)
-- Online: CS236: Deep Generative Models, Stanford (Stefano Ermon)
 - Online: CS224W: Machine Learning with Graphs, Stanford (Jure Leskovec)
 - Big Data Analysis (Graduate Course; Grade: 18/20), AUT (Dr. Mostafa Chehreghani)
+- Online: CS231N: Deep Learning for Computer Vision, Stanford (Fei-Fei Li)
 
 ---
 
@@ -117,4 +117,12 @@ Android app (Kotlin, MediaPipe Pose Landmarker) analyzing squats, sit-ups, push-
 
 ---
 
-*Last update: October 6, 2026*
+## References
+
+- Mostafa H. Chehreghani (Asst. Prof.), mostafa.chehreghani@aut.ac.ir
+- Ehsan Nazerfard (Asst. Prof.), nazerfard@aut.ac.ir
+- Hamed Farbeh (Asst. Prof.), farbeh@aut.ac.ir
+
+---
+
+*Last update: November 25, 2026*
