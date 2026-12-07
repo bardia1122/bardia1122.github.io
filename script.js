@@ -26,6 +26,32 @@
   // Follow the system setting until the visitor picks a theme explicitly.
   window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", syncButtons);
 
+  // Interest graph: hovering a node highlights it, its edges and its neighbors.
+  var graph = document.querySelector(".interest-graph");
+  if (graph) {
+    var nodes = graph.querySelectorAll(".n");
+    var edges = graph.querySelectorAll(".e");
+    nodes.forEach(function (n) {
+      var id = n.getAttribute("data-id");
+      n.addEventListener("mouseenter", function () {
+        var near = {}; near[id] = true;
+        edges.forEach(function (e) {
+          var a = e.getAttribute("data-a"), b = e.getAttribute("data-b");
+          var hit = a === id || b === id;
+          e.classList.toggle("on", hit);
+          if (hit) { if (a) near[a] = true; if (b) near[b] = true; }
+        });
+        nodes.forEach(function (m) { m.classList.toggle("on", !!near[m.getAttribute("data-id")]); });
+        graph.classList.add("focus");
+      });
+      n.addEventListener("mouseleave", function () {
+        graph.classList.remove("focus");
+        edges.forEach(function (e) { e.classList.remove("on"); });
+        nodes.forEach(function (m) { m.classList.remove("on"); });
+      });
+    });
+  }
+
   var year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
 

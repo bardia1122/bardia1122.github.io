@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bardia Sabagh Kermani</title>
-  <meta name="description" content="Computer Engineering undergraduate at Amirkabir University of Technology working on graph neural networks, knowledge graphs for drug discovery, and efficient on-device computer vision.">
+  <meta name="description" content="Computer Engineering undergraduate at Amirkabir University of Technology working in machine learning: graph neural networks, knowledge graphs for drug discovery, and computer vision.">
   <meta property="og:title" content="Bardia Sabagh Kermani">
   <meta property="og:description" content="Graph learning for drug discovery, knowledge graphs, and on-device computer vision.">
   <meta property="og:type" content="website">
@@ -20,8 +20,8 @@
       if (t) document.documentElement.setAttribute("data-theme", t);
     } catch (e) {}
   </script>
-  <link rel="stylesheet" href="style.css?v=9">
-  <script src="script.js?v=9" defer></script>
+  <link rel="stylesheet" href="style.css?v=11">
+  <script src="script.js?v=11" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -54,7 +54,7 @@
         <a href="#experience" style="--c: var(--mint)">Work</a>
         <a href="#teaching" style="--c: var(--pink)">Teaching</a>
         <a href="#skills" style="--c: var(--cobalt)">Skills</a>
-        <a href="#more" style="--c: var(--sun)">Odds &amp; ends</a>
+        <a href="#more" style="--c: var(--sun)">Honors &amp; courses</a>
         <a href="#contact" style="--c: var(--tomato)">Contact</a>
       </nav>
 
@@ -63,20 +63,72 @@
 
     <main id="main">
       <header class="intro">
-        <p class="hello">Hi, I'm</p>
+        <p class="eyebrow">Computer Engineering &middot; Amirkabir University of Technology</p>
         <h1>Bardia Sabagh&nbsp;Kermani</h1>
         <p class="lead">
-          I'm a final-year Computer Engineering student at Amirkabir University of Technology.
-          These days I spend most of my time asking what graph neural networks actually <em>learn</em>,
-          especially on biomedical <mark>knowledge graphs for drug repurposing</mark>.
-          Before that, I worked on getting object detectors to run fast enough on an ordinary phone
-          to warn pedestrians about obstacles in real time.
+          I'm a final-year undergraduate working in machine learning, mostly along two lines:
+          <mark>graph neural networks</mark> and <mark>computer vision</mark>.
+          On the graph side, I study what GNNs actually <em>learn</em>, particularly on biomedical knowledge graphs for drug repurposing.
+          On the vision side, I've worked on real-time object detection that runs on an ordinary phone to warn pedestrians about obstacles,
+          along with the benchmark dataset behind it.
         </p>
-        <ul class="stickers" aria-label="Research interests">
+
+        <figure class="interest-graph" aria-hidden="true">
+          <svg viewBox="0 0 800 232" xmlns="http://www.w3.org/2000/svg">
+            <g class="edges">
+              <line class="e" data-a="gnn" data-b="kg"    x1="150" y1="122" x2="330" y2="56"/>
+              <line class="e" data-a="gnn" data-b="drug"  x1="150" y1="122" x2="372" y2="176"/>
+              <line class="e" data-a="kg"  data-b="drug"  x1="330" y1="56"  x2="372" y2="176"/>
+              <line class="e bridge" data-a="gnn" data-b="eff" x1="150" y1="122" x2="520" y2="104"/>
+              <line class="e" data-a="eff" data-b="cv"    x1="520" y1="104" x2="690" y2="62"/>
+              <line class="e" data-a="eff" data-b="data"  x1="520" y1="104" x2="640" y2="180"/>
+              <line class="e" data-a="cv"  data-b="data"  x1="690" y1="62"  x2="640" y2="180"/>
+              <line class="e s" data-a="gnn" x1="150" y1="122" x2="44"  y2="64"/>
+              <line class="e s" data-a="gnn" x1="150" y1="122" x2="70"  y2="196"/>
+              <line class="e s" data-a="kg"  x1="330" y1="56"  x2="440" y2="20"/>
+              <line class="e s" data-a="drug" x1="372" y1="176" x2="262" y2="210"/>
+              <line class="e s" data-a="cv"  x1="690" y1="62"  x2="772" y2="136"/>
+              <line class="e s" data-a="data" x1="640" y1="180" x2="772" y2="136"/>
+            </g>
+            <g class="small">
+              <circle cx="44"  cy="64"  r="4"/>
+              <circle cx="70"  cy="196" r="4"/>
+              <circle cx="440" cy="20"  r="4"/>
+              <circle cx="262" cy="210" r="4"/>
+              <circle cx="772" cy="136" r="4"/>
+            </g>
+            <g class="n" data-id="gnn" style="--c: var(--tomato)">
+              <circle cx="150" cy="122" r="10"/>
+              <text x="166" y="112">Graph neural networks</text>
+            </g>
+            <g class="n" data-id="kg" style="--c: var(--tomato)">
+              <circle cx="330" cy="56" r="10"/>
+              <text x="346" y="61">Knowledge graphs</text>
+            </g>
+            <g class="n" data-id="drug" style="--c: var(--mint)">
+              <circle cx="372" cy="176" r="10"/>
+              <text x="388" y="181">Drug discovery</text>
+            </g>
+            <g class="n" data-id="eff" style="--c: var(--sun)">
+              <circle cx="520" cy="104" r="10"/>
+              <text x="520" y="82" text-anchor="middle">Efficient, on-device DL</text>
+            </g>
+            <g class="n" data-id="cv" style="--c: var(--cobalt)">
+              <circle cx="690" cy="62" r="10"/>
+              <text x="678" y="40" text-anchor="end">Computer vision</text>
+            </g>
+            <g class="n" data-id="data" style="--c: var(--pink)">
+              <circle cx="640" cy="180" r="10"/>
+              <text x="626" y="214" text-anchor="end">Datasets &amp; benchmarking</text>
+            </g>
+          </svg>
+        </figure>
+        <ul class="interests" aria-label="Research interests">
           <li style="--c: var(--tomato)">GNNs &amp; knowledge graphs</li>
           <li style="--c: var(--mint)">Graph learning for drug discovery</li>
           <li style="--c: var(--cobalt)">Computer vision</li>
           <li style="--c: var(--sun)">Efficient &amp; on-device deep learning</li>
+          <li style="--c: var(--pink)">Datasets &amp; benchmarking</li>
         </ul>
       </header>
 
@@ -115,14 +167,14 @@
             <p class="venue">Submitted to <em>Nature Communications</em></p>
             <h3 class="title">Disentangling Curated Knowledge from Graph Learning in Zero-Shot Drug Repurposing</h3>
             <p class="authors">R. Ganjipour, <strong>B. Sabagh Kermani</strong>, M. Haghir Chehreghani</p>
-            <p class="note">We ran 12 ablations of TxGNN. The punchline: just <b>two curated relations</b>, only 2.8% of the graph's edges, account for <b>84%</b> of its zero-shot performance.</p>
+            <p class="note">Across 12 ablations of TxGNN, just <b>two curated relations</b> (2.8% of edges) explain <b>84%</b> of its zero-shot performance.</p>
           </li>
 
           <li class="paper" style="--c: var(--cobalt)">
             <p class="venue">Submitted to <a href="https://ietresearch.onlinelibrary.wiley.com/journal/23983396"><em>IET Cyber-Physical Systems: Theory &amp; Applications</em></a></p>
             <h3 class="title">Real-Time Obstacle Detection and Distance Estimation on Smartphones for Visually Impaired and Distracted Pedestrians</h3>
             <p class="authors">A. Zandi, S. Nami, R. Ganjipour, <strong>B. Sabagh Kermani</strong>, A. Tarabkhah, H. Farbeh</p>
-            <p class="note"><span class="my">My part</span> I implemented the early-exit heads, the ARCore depth-based distance estimation (with a monocular fallback), and the on-device benchmarks. YOLOv8n got up to <b>8&times; faster</b> on a mid-range phone: 3.2&nbsp;s down to 0.39&nbsp;s.</p>
+            <p class="note"><span class="my">My role</span> I implemented the early-exit heads, the ARCore depth-based distance estimation (with a monocular fallback), and the on-device benchmarks. YOLOv8n got up to <b>8&times; faster</b> on a mid-range phone: 3.2&nbsp;s down to 0.39&nbsp;s.</p>
             <p class="links"><a href="https://arxiv.org/abs/2611.00040">arXiv</a><a href="https://github.com/Real-time-Obstacle-Detector/Android-Application">Code</a></p>
           </li>
 
@@ -130,7 +182,7 @@
             <p class="venue">Submitted to <a href="https://link.springer.com/journal/11042"><em>Multimedia Tools and Applications</em></a></p>
             <h3 class="title">ROD-Dataset: A Pedestrian-Perspective Benchmark of 25 Urban Obstacle Classes for YOLO-Based Detection</h3>
             <p class="authors">A. Zandi, A. Azami, <strong>B. Sabagh Kermani</strong>, P. Abbasian, R. Ganjipour, S. Nami, H. Farbeh</p>
-            <p class="note">24,326 images, 25 classes, six YOLO generations benchmarked, and <b>100K+ downloads</b> on Hugging Face. <span class="my">My part</span> Collecting and annotating some of the field imagery shot in Tehran and Toronto.</p>
+            <p class="note">24,326 images, 25 classes, six YOLO generations benchmarked, and <b>100K+ downloads</b> on Hugging Face. <span class="my">My role</span> Collected and annotated part of the Tehran/Toronto field imagery.</p>
             <p class="links"><a href="https://arxiv.org/abs/2611.00681">arXiv</a><a href="https://www.kaggle.com/datasets/abtinzandi/obstacle-detection-dataset">Kaggle</a><a href="https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO">Hugging Face</a></p>
           </li>
 
@@ -138,7 +190,7 @@
             <p class="venue">Submitted to <a href="https://www.tandfonline.com/journals/iidt20/"><em>Disability and Rehabilitation: Assistive Technology</em></a></p>
             <h3 class="title">From White Canes to Edge AI: A Survey of Assistive Navigation Technologies for Blind and Low-Vision Individuals</h3>
             <p class="authors">A. Zandi, A. Ashrafi, S. Nami, S. S. Neghahban, A. Entezari, P. Abbasian, A. Azami, P. Taherzadeh, <strong>B. Sabagh Kermani</strong>, R. Ganjipour, H. Farbeh</p>
-            <p class="note">A PRISMA review of 108 studies. <span class="my">My part</span> Reviewing the lightweight-detection literature from autonomous driving and agriculture.</p>
+            <p class="note">A PRISMA review of 108 studies. <span class="my">My role</span> Reviewed the lightweight-detection literature from autonomous driving and agriculture.</p>
             <p class="links"><a href="https://arxiv.org/abs/2611.00671">arXiv</a></p>
           </li>
         </ol>
@@ -177,7 +229,7 @@
           <p class="when">Side project</p>
           <div>
             <h3>IO Motion <span class="soft">&mdash; on-device pose estimation &amp; fitness analysis</span></h3>
-            <p>An Android app (Kotlin + MediaPipe Pose Landmarker) that watches you do squats, sit-ups, push-ups, and planks from the live camera or a video, counts reps, and scores your form. Everything runs offline on the phone.</p>
+            <p>Android app (Kotlin, MediaPipe Pose Landmarker) that analyzes squats, sit-ups, push-ups, and planks from the live camera or video, with rep counting and biomechanical KPI scoring, fully offline.</p>
             <p class="links"><a href="https://github.com/bardia1122/IO_motion">GitHub</a></p>
           </div>
         </article>
@@ -218,7 +270,7 @@
       </section>
 
       <section id="skills" class="reveal" style="--c: var(--cobalt)">
-        <h2>Toolbox</h2>
+        <h2>Skills</h2>
         <dl class="skills">
           <div>
             <dt>Graph ML &amp; deep learning</dt>
@@ -236,7 +288,7 @@
       </section>
 
       <section id="more" class="reveal" style="--c: var(--sun)">
-        <h2>Odds &amp; ends</h2>
+        <h2>Honors, courses &amp; languages</h2>
         <div class="odds">
           <div>
             <h3>Honors</h3>
@@ -264,7 +316,7 @@
       </section>
 
       <section id="contact" class="reveal" style="--c: var(--tomato)">
-        <h2>Say hello</h2>
+        <h2>Contact</h2>
         <p class="lead small">I'm looking for graduate positions and research collaborations in graph learning, knowledge graphs, and efficient deep learning. Email is the best way to reach me.</p>
         <p class="contact-big"><a href="mailto:bardia112@gmail.com">bardia112@gmail.com</a></p>
         <p class="links"><a href="https://scholar.google.com/citations?user=L8dbYLEAAAAJ&amp;hl=en">Google Scholar</a><a href="https://github.com/bardia1122">GitHub</a><a href="https://www.linkedin.com/in/bardia-sabagh-kermani/">LinkedIn</a></p>
